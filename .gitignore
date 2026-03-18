@@ -1,0 +1,32 @@
+# Dependencies
+**/node_modules/
+**/.next/
+**/build/
+**/dist/
+**/__pycache__/
+*.pyc
+
+# Sensitive Data
+server/credentials.json
+frontend/.env.local
+.env*
+*.pem
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+server/paramiko.log
+
+# Python
+.venv/
+env/
+venv/
+lib/
+bin/
+include/
+shared/

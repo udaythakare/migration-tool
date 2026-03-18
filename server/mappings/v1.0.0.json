@@ -1,0 +1,5958 @@
+[
+  {
+    "source_table": "guarantee_material",
+    "target_table": "tbl_quotation_lift_material",
+    "columns": [
+      {
+        "src": "guarantee_material_id",
+        "dst": "material_main_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "mod_quot_id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "material_name",
+        "dst": "other_material_name",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "handover_data_detail",
+    "target_table": "handover_data_detail",
+    "columns": [
+      {
+        "src": "id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_id",
+        "dst": "job_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "lead_id",
+        "dst": "lead_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "customer_id",
+        "dst": "customer_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "site_id",
+        "dst": "site_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "handover_date",
+        "dst": "handover_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "from_date",
+        "dst": "from_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "to_date",
+        "dst": "to_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "service_period",
+        "dst": "site_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "is_handover",
+        "dst": "is_handover",
+        "type_convert": "auto"
+      },
+      {
+        "src": "lift_qnty",
+        "dst": "tenant",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_lift_detail",
+        "dst": "job_id",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "lop_type",
+    "target_table": "tbl_lop_type",
+    "columns": [
+      {
+        "src": "id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "operator_type",
+        "dst": "operator_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "lop_type",
+        "dst": "operator_type",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_accessories",
+    "target_table": "tbl_harness",
+    "columns": [
+      {
+        "src": "accessories_id",
+        "dst": "harness_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "accessories",
+        "dst": "harness_price",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_activity",
+    "target_table": "tbl_activity",
+    "columns": [
+      {
+        "src": "activity_id",
+        "dst": "activity_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "lead_id",
+        "dst": "lead_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "todo_id",
+        "dst": "todo_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "activity_title",
+        "dst": "activity_title",
+        "type_convert": "auto"
+      },
+      {
+        "src": "feedback1",
+        "dst": "feedback",
+        "type_convert": "auto"
+      },
+      {
+        "src": "feedback2",
+        "dst": "feedback",
+        "type_convert": "auto"
+      },
+      {
+        "src": "feedback3",
+        "dst": "feedback",
+        "type_convert": "auto"
+      },
+      {
+        "src": "feedback4",
+        "dst": "feedback",
+        "type_convert": "auto"
+      },
+      {
+        "src": "activity_by",
+        "dst": "activity_by",
+        "type_convert": "auto"
+      },
+      {
+        "src": "activity_date",
+        "dst": "activity_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "activity_time",
+        "dst": "activity_time",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_admin",
+    "target_table": "tbl_ard",
+    "columns": [
+      {
+        "src": "id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "username",
+        "dst": "operator_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "password",
+        "dst": "operator_type",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_air_system",
+    "target_table": "tbl_air_system",
+    "columns": [
+      {
+        "src": "air_system_id",
+        "dst": "air_system_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "air_system_name",
+        "dst": "air_system_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "passenger",
+        "dst": "air_system_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "prize",
+        "dst": "price",
+        "type_convert": "auto"
+      },
+      {
+        "src": "air_type",
+        "dst": "air_type_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quantity",
+        "dst": "quantity",
+        "type_convert": "auto"
+      },
+      {
+        "src": "capacity_term",
+        "dst": "capacity_type",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_amc_invoice",
+    "target_table": "tbl_amc_invoice",
+    "columns": [
+      {
+        "src": "invoice_id",
+        "dst": "invoice_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "invoice_no",
+        "dst": "invoice_no",
+        "type_convert": "auto"
+      },
+      {
+        "src": "invoice_date",
+        "dst": "invoice_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_no",
+        "dst": "job_no",
+        "type_convert": "auto"
+      },
+      {
+        "src": "renewl_job_id",
+        "dst": "renewl_job_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "desc_of_service",
+        "dst": "desc_of_service",
+        "type_convert": "auto"
+      },
+      {
+        "src": "sac_code",
+        "dst": "sac_code",
+        "type_convert": "auto"
+      },
+      {
+        "src": "base_amt",
+        "dst": "base_amt",
+        "type_convert": "auto"
+      },
+      {
+        "src": "cgst_amt",
+        "dst": "cgst_amt",
+        "type_convert": "auto"
+      },
+      {
+        "src": "sgst_amt",
+        "dst": "sgst_amt",
+        "type_convert": "auto"
+      },
+      {
+        "src": "total_amt",
+        "dst": "total_amt",
+        "type_convert": "auto"
+      },
+      {
+        "src": "pay_for",
+        "dst": "pay_for",
+        "type_convert": "auto"
+      },
+      {
+        "src": "is_cleared",
+        "dst": "is_cleared",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_amc_job",
+    "target_table": "tbl_amc_job",
+    "columns": [
+      {
+        "src": "job_id",
+        "dst": "job_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "renewl_status",
+        "dst": "renewl_status",
+        "type_convert": "auto"
+      },
+      {
+        "src": "lead_id",
+        "dst": "lead_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "customer_id",
+        "dst": "customer_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "site_id",
+        "dst": "site_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "contract_type",
+        "dst": "contract_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "make_of_elevator",
+        "dst": "make_of_elevator",
+        "type_convert": "auto"
+      },
+      {
+        "src": "no_of_elevator",
+        "dst": "no_of_elevator",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_no",
+        "dst": "job_no",
+        "type_convert": "auto"
+      },
+      {
+        "src": "customer_gst_no",
+        "dst": "customer_gst_no",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_type",
+        "dst": "job_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "start_date",
+        "dst": "start_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "end_date",
+        "dst": "end_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "no_of_services",
+        "dst": "no_of_services",
+        "type_convert": "auto"
+      },
+      {
+        "src": "sales_executive_id",
+        "dst": "sales_executive_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "service_engineer_id",
+        "dst": "service_engineer_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_amount",
+        "dst": "job_amount",
+        "type_convert": "auto"
+      },
+      {
+        "src": "amount_with_GST",
+        "dst": "amount_with_gst",
+        "type_convert": "auto"
+      },
+      {
+        "src": "amount_without_GST",
+        "dst": "amount_without_gst",
+        "type_convert": "auto"
+      },
+      {
+        "src": "payment_term",
+        "dst": "payment_term",
+        "type_convert": "auto"
+      },
+      {
+        "src": "gst_percentage",
+        "dst": "gst_percentage",
+        "type_convert": "auto"
+      },
+      {
+        "src": "deal_date",
+        "dst": "deal_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_lift_detail",
+        "dst": "job_lift_detail",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_status",
+        "dst": "job_status",
+        "type_convert": "auto"
+      },
+      {
+        "src": "status",
+        "dst": "status",
+        "type_convert": "auto"
+      },
+      {
+        "src": "renewal_remark",
+        "dst": "renewal_remark",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_amc_job_activity",
+    "target_table": "tbl_amc_job_activity",
+    "columns": [
+      {
+        "src": "job_activity_id",
+        "dst": "job_activity_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_id",
+        "dst": "job_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_activity_type",
+        "dst": "job_activity_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "activity_date",
+        "dst": "activity_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "activity_time",
+        "dst": "activity_time",
+        "type_convert": "auto"
+      },
+      {
+        "src": "activity_description",
+        "dst": "activity_description",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_service",
+        "dst": "job_service",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_type_work",
+        "dst": "job_type_work",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_activity_by",
+        "dst": "job_activity_by",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_activity_by2",
+        "dst": "job_activity_by2",
+        "type_convert": "auto"
+      },
+      {
+        "src": "mail_sent",
+        "dst": "mail_sent",
+        "type_convert": "auto"
+      },
+      {
+        "src": "remark",
+        "dst": "remark",
+        "type_convert": "auto"
+      },
+      {
+        "src": "signature_name",
+        "dst": "signature_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "signature_value",
+        "dst": "signature_value",
+        "type_convert": "auto"
+      },
+      {
+        "src": "customer_feedback",
+        "dst": "customer_feedback",
+        "type_convert": "auto"
+      },
+      {
+        "src": "in_time",
+        "dst": "in_time",
+        "type_convert": "auto"
+      },
+      {
+        "src": "out_time",
+        "dst": "out_time",
+        "type_convert": "auto"
+      },
+      {
+        "src": "act_service",
+        "dst": "act_service",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_amc_job_payment",
+    "target_table": "tbl_amc_job_payment",
+    "columns": [
+      {
+        "src": "payment_id",
+        "dst": "payment_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_id",
+        "dst": "job_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "payment_date",
+        "dst": "payment_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "invoice_no",
+        "dst": "invoice_no",
+        "type_convert": "auto"
+      },
+      {
+        "src": "pay_for",
+        "dst": "pay_for",
+        "type_convert": "auto"
+      },
+      {
+        "src": "payment_type",
+        "dst": "payment_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "cheque_no",
+        "dst": "cheque_no",
+        "type_convert": "auto"
+      },
+      {
+        "src": "bank_name",
+        "dst": "bank_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "branch_name",
+        "dst": "branch_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "amount_paid",
+        "dst": "amount_paid",
+        "type_convert": "auto"
+      },
+      {
+        "src": "payment_cleared",
+        "dst": "payment_cleared",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_amc_quatation",
+    "target_table": "tbl_amc_quatation",
+    "columns": [
+      {
+        "src": "amc_quatation_id",
+        "dst": "amc_quatation_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quatation_date",
+        "dst": "quatation_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "lead_id",
+        "dst": "lead_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "enquiry_id",
+        "dst": "enquiry_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "customer_id",
+        "dst": "customer_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "site_id",
+        "dst": "site_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "no_of_elevator",
+        "dst": "no_of_elevator",
+        "type_convert": "auto"
+      },
+      {
+        "src": "make_of_elevator",
+        "dst": "make_of_elevator",
+        "type_convert": "auto"
+      },
+      {
+        "src": "type_of_elevator",
+        "dst": "type_of_elevator",
+        "type_convert": "auto"
+      },
+      {
+        "src": "from_date",
+        "dst": "from_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "to_date",
+        "dst": "to_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "amount_ordinary",
+        "dst": "amount_ordinary",
+        "type_convert": "auto"
+      },
+      {
+        "src": "gst_ordinary",
+        "dst": "gst_ordinary",
+        "type_convert": "auto"
+      },
+      {
+        "src": "status",
+        "dst": "status",
+        "type_convert": "auto"
+      },
+      {
+        "src": "is_final_ordinary",
+        "dst": "is_final_ordinary",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quot_final_date",
+        "dst": "quot_final_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "amount_semicomp",
+        "dst": "amount_semicomp",
+        "type_convert": "auto"
+      },
+      {
+        "src": "gst_semi",
+        "dst": "gst_semi",
+        "type_convert": "auto"
+      },
+      {
+        "src": "is_final_semicomp",
+        "dst": "is_final_semicomp",
+        "type_convert": "auto"
+      },
+      {
+        "src": "amount_comp",
+        "dst": "amount_comp",
+        "type_convert": "auto"
+      },
+      {
+        "src": "gst_comp",
+        "dst": "gst_comp",
+        "type_convert": "auto"
+      },
+      {
+        "src": "is_final_comp",
+        "dst": "is_final_comp",
+        "type_convert": "auto"
+      },
+      {
+        "src": "type_contract",
+        "dst": "type_contract",
+        "type_convert": "auto"
+      },
+      {
+        "src": "no_of_services",
+        "dst": "no_of_services",
+        "type_convert": "auto"
+      },
+      {
+        "src": "gst_percentage",
+        "dst": "gst_percentage",
+        "type_convert": "auto"
+      },
+      {
+        "src": "gst_no",
+        "dst": "gst_no",
+        "type_convert": "auto"
+      },
+      {
+        "src": "is_final",
+        "dst": "is_final",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_status",
+        "dst": "job_status",
+        "type_convert": "auto"
+      },
+      {
+        "src": "payment_term",
+        "dst": "payment_term",
+        "type_convert": "auto"
+      },
+      {
+        "src": "forecast_month",
+        "dst": "forecast_month",
+        "type_convert": "auto"
+      },
+      {
+        "src": "created_by",
+        "dst": "created_by",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_amc_renewal_quatation",
+    "target_table": "tbl_amc_renewal_quatation",
+    "columns": [
+      {
+        "src": "renewl_qua_id",
+        "dst": "renewl_qua_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "renewl_quat_dt",
+        "dst": "renewl_qua_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "pre_job_id",
+        "dst": "pre_job_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "customer_id",
+        "dst": "customer_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "site_id",
+        "dst": "site_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "no_of_elevetor",
+        "dst": "no_of_elevator",
+        "type_convert": "auto"
+      },
+      {
+        "src": "make_of_eleveter",
+        "dst": "make_of_elevator",
+        "type_convert": "auto"
+      },
+      {
+        "src": "type_of_elevetor",
+        "dst": "type_of_elevator",
+        "type_convert": "auto"
+      },
+      {
+        "src": "form_dt",
+        "dst": "from_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "to_dt",
+        "dst": "to_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "amt_ordinary",
+        "dst": "amount_ordinary",
+        "type_convert": "auto"
+      },
+      {
+        "src": "gst_ordinary",
+        "dst": "gst_ordinary",
+        "type_convert": "auto"
+      },
+      {
+        "src": "is_final_ordinary",
+        "dst": "is_final_ordinary",
+        "type_convert": "auto"
+      },
+      {
+        "src": "amount_semicomp",
+        "dst": "amount_semicomp",
+        "type_convert": "auto"
+      },
+      {
+        "src": "gst_semi",
+        "dst": "gst_semi",
+        "type_convert": "auto"
+      },
+      {
+        "src": "is_final_semicomp",
+        "dst": "is_final_semicomp",
+        "type_convert": "auto"
+      },
+      {
+        "src": "amount_comp",
+        "dst": "amount_comp",
+        "type_convert": "auto"
+      },
+      {
+        "src": "gst_comp",
+        "dst": "gst_comp",
+        "type_convert": "auto"
+      },
+      {
+        "src": "is_final_comp",
+        "dst": "is_final_comp",
+        "type_convert": "auto"
+      },
+      {
+        "src": "type_contract",
+        "dst": "type_contract",
+        "type_convert": "auto"
+      },
+      {
+        "src": "no_of_services",
+        "dst": "no_of_services",
+        "type_convert": "auto"
+      },
+      {
+        "src": "gst_percentage",
+        "dst": "gst_percentage",
+        "type_convert": "auto"
+      },
+      {
+        "src": "gst_no",
+        "dst": "gst_no",
+        "type_convert": "auto"
+      },
+      {
+        "src": "is_final",
+        "dst": "is_final",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_status",
+        "dst": "job_status",
+        "type_convert": "auto"
+      },
+      {
+        "src": "payment_term",
+        "dst": "payment_term",
+        "type_convert": "auto"
+      },
+      {
+        "src": "is_deleted",
+        "dst": "is_revised",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_amc_renewl_job",
+    "target_table": "tbl_amc_renewl_job",
+    "columns": [
+      {
+        "src": "job_renewl_id",
+        "dst": "job_renewl_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "pre_job_id",
+        "dst": "pre_job_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "customer_id",
+        "dst": "customer_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "site_id",
+        "dst": "site_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "contract_type",
+        "dst": "contract_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "make_of_elevator",
+        "dst": "make_of_elevator",
+        "type_convert": "auto"
+      },
+      {
+        "src": "no_of_elevator",
+        "dst": "no_of_elevator",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_no",
+        "dst": "job_no",
+        "type_convert": "auto"
+      },
+      {
+        "src": "customer_gst_no",
+        "dst": "customer_gst_no",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_type",
+        "dst": "job_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "start_date",
+        "dst": "start_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "end_date",
+        "dst": "end_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "no_of_services",
+        "dst": "no_of_services",
+        "type_convert": "auto"
+      },
+      {
+        "src": "sales_executive_id",
+        "dst": "sales_executive_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "service_engineer_id",
+        "dst": "service_engineer_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_amount",
+        "dst": "job_amount",
+        "type_convert": "auto"
+      },
+      {
+        "src": "amount_with_GST",
+        "dst": "amount_with_gst",
+        "type_convert": "auto"
+      },
+      {
+        "src": "amount_without_GST",
+        "dst": "amount_without_gst",
+        "type_convert": "auto"
+      },
+      {
+        "src": "payment_term",
+        "dst": "payment_term",
+        "type_convert": "auto"
+      },
+      {
+        "src": "gst_percentage",
+        "dst": "gst_percentage",
+        "type_convert": "auto"
+      },
+      {
+        "src": "deal_date",
+        "dst": "deal_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_lift_detail",
+        "dst": "job_lift_detail",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_status",
+        "dst": "job_status",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_amc_renewl_job_activity",
+    "target_table": "tbl_amc_renewl_job_activity",
+    "columns": [
+      {
+        "src": "job_activity_id",
+        "dst": "job_activity_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_id",
+        "dst": "job_renewl_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_activity_type",
+        "dst": "job_activity_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "activity_date",
+        "dst": "activity_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "activity_time",
+        "dst": "activity_time",
+        "type_convert": "auto"
+      },
+      {
+        "src": "activity_description",
+        "dst": "activity_description",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_service",
+        "dst": "job_service",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_type_work",
+        "dst": "job_type_work",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_activity_by",
+        "dst": "job_activity_by",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_activity_by2",
+        "dst": "job_activity_by2",
+        "type_convert": "auto"
+      },
+      {
+        "src": "mail_sent",
+        "dst": "mail_sent",
+        "type_convert": "auto"
+      },
+      {
+        "src": "remark",
+        "dst": "remark",
+        "type_convert": "auto"
+      },
+      {
+        "src": "signature_name",
+        "dst": "signature_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "signature_value",
+        "dst": "signature_value",
+        "type_convert": "auto"
+      },
+      {
+        "src": "customer_feedback",
+        "dst": "customer_feedback",
+        "type_convert": "auto"
+      },
+      {
+        "src": "in_time",
+        "dst": "in_time",
+        "type_convert": "auto"
+      },
+      {
+        "src": "out_time",
+        "dst": "out_time",
+        "type_convert": "auto"
+      },
+      {
+        "src": "act_service",
+        "dst": "act_service",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_ard",
+    "target_table": "tbl_ard",
+    "columns": [
+      {
+        "src": "id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "ard_device",
+        "dst": "ard_device",
+        "type_convert": "auto"
+      },
+      {
+        "src": "prize",
+        "dst": "price",
+        "type_convert": "auto"
+      },
+      {
+        "src": "capacity_term",
+        "dst": "capacity_type",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_assigned_rights",
+    "target_table": "tbl_weight",
+    "columns": [
+      {
+        "src": "assign_right_id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "role_id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "right_id",
+        "dst": "unit_id",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_attached_job_document",
+    "target_table": "tbl_ni_job_document",
+    "columns": [
+      {
+        "src": "job_doc_id",
+        "dst": "job_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_no",
+        "dst": "job_no",
+        "type_convert": "auto"
+      },
+      {
+        "src": "doc_add_date",
+        "dst": "doc_add_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "document_name",
+        "dst": "document_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "file_path",
+        "dst": "file_path",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_bracket",
+    "target_table": "tbl_bracket",
+    "columns": [
+      {
+        "src": "id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "prize",
+        "dst": "price",
+        "type_convert": "auto"
+      },
+      {
+        "src": "floors",
+        "dst": "floor_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "bracket_type",
+        "dst": "bracket_type",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_breakdown_todo",
+    "target_table": "tbl_breakdown_todo",
+    "columns": [
+      {
+        "src": "cust_todo_id",
+        "dst": "cust_todo_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "customer_site_id",
+        "dst": "customer_site_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "user",
+        "dst": "purpose",
+        "type_convert": "auto"
+      },
+      {
+        "src": "purpose",
+        "dst": "purpose",
+        "type_convert": "auto"
+      },
+      {
+        "src": "todo_date",
+        "dst": "todo_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "time",
+        "dst": "time",
+        "type_convert": "auto"
+      },
+      {
+        "src": "venue",
+        "dst": "venue",
+        "type_convert": "auto"
+      },
+      {
+        "src": "activity_id",
+        "dst": "activity_by",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_activity_type",
+        "dst": "job_activity_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "status",
+        "dst": "status",
+        "type_convert": "auto"
+      },
+      {
+        "src": "complaint_name",
+        "dst": "complaint_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "compalint_mob",
+        "dst": "compalint_mob",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_cabin_ceiling",
+    "target_table": "tbl_cabin_ceiling",
+    "columns": [
+      {
+        "src": "ceiling_id",
+        "dst": "ceiling_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "ceiling_name",
+        "dst": "ceiling_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "prize",
+        "dst": "price",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_cabin_flooring",
+    "target_table": "tbl_cabin_flooring",
+    "columns": [
+      {
+        "src": "flooring_id",
+        "dst": "flooring_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "flooring_name",
+        "dst": "flooring_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "prize",
+        "dst": "price",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_cabin_subtype",
+    "target_table": "tbl_cabin_subtype",
+    "columns": [
+      {
+        "src": "id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "cabin_name",
+        "dst": "cabin_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "cabin_sub_name",
+        "dst": "cabin_sub_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "prize",
+        "dst": "prize",
+        "type_convert": "auto"
+      },
+      {
+        "src": "capacity_term",
+        "dst": "capacity_type",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_cabin_type",
+    "target_table": "tbl_cabin_type",
+    "columns": [
+      {
+        "src": "id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "cabin_type",
+        "dst": "cabintype",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_car_door_open_type",
+    "target_table": "tbl_car_door_type",
+    "columns": [
+      {
+        "src": "car_open_side_id",
+        "dst": "car_door_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "car_door_open_side",
+        "dst": "car_door_id",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_car_door_subtype",
+    "target_table": "tbl_car_door_subtype",
+    "columns": [
+      {
+        "src": "id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "operator_type",
+        "dst": "operator_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "car_door_type",
+        "dst": "car_door_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "car_door_subtype",
+        "dst": "car_door_subtype",
+        "type_convert": "auto"
+      },
+      {
+        "src": "prize",
+        "dst": "price",
+        "type_convert": "auto"
+      },
+      {
+        "src": "size",
+        "dst": "size",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_car_door_type",
+    "target_table": "tbl_car_door_type",
+    "columns": [
+      {
+        "src": "car_door_id",
+        "dst": "car_door_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "car_door_type",
+        "dst": "car_door_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "operator_type",
+        "dst": "operator_type",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_collapsible",
+    "target_table": "tbl_cop",
+    "columns": [
+      {
+        "src": "Id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "name",
+        "dst": "cop_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "prize",
+        "dst": "price",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_combination_bracket",
+    "target_table": "tbl_contracts",
+    "columns": [
+      {
+        "src": "Id",
+        "dst": "contract_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "name",
+        "dst": "contract_name",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_control_panel_make",
+    "target_table": "tbl_control_panel_type",
+    "columns": [
+      {
+        "src": "tbl_control_panel_make_id",
+        "dst": "control_panel_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "control_panel_make",
+        "dst": "control_panel_type",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_control_panel_type",
+    "target_table": "tbl_control_panel_type",
+    "columns": [
+      {
+        "src": "id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "control_panel_type",
+        "dst": "control_panel_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "material_type",
+        "dst": "machine_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "operator_type",
+        "dst": "operator_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "prize",
+        "dst": "price",
+        "type_convert": "auto"
+      },
+      {
+        "src": "capacity_term",
+        "dst": "capacity_type",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_cop",
+    "target_table": "tbl_cop",
+    "columns": [
+      {
+        "src": "id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "cop_name",
+        "dst": "cop_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "operator_type",
+        "dst": "operator_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "floors",
+        "dst": "floors",
+        "type_convert": "auto"
+      },
+      {
+        "src": "prize",
+        "dst": "price",
+        "type_convert": "auto"
+      },
+      {
+        "src": "cop_type",
+        "dst": "cop_type",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_counter_frame",
+    "target_table": "tbl_counter_frame",
+    "columns": [
+      {
+        "src": "id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "counter_frame_name",
+        "dst": "counter_frame_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "counter_frame_type",
+        "dst": "counter_frame_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "operator_type",
+        "dst": "capacity_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "prize",
+        "dst": "price",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_counter_weight",
+    "target_table": "tbl_counter_weight",
+    "columns": [
+      {
+        "src": "id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "counter_frame_name",
+        "dst": "counter_weight_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "counter_frame_type",
+        "dst": "counter_weight_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "floors",
+        "dst": "floors",
+        "type_convert": "auto"
+      },
+      {
+        "src": "prize",
+        "dst": "price",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_counter_weight_hydraulic",
+    "target_table": "tbl_counter_weight",
+    "columns": [
+      {
+        "src": "id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "counter_frame_name",
+        "dst": "counter_weight_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "counter_frame_type",
+        "dst": "counter_weight_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "floors",
+        "dst": "floors",
+        "type_convert": "auto"
+      },
+      {
+        "src": "prize",
+        "dst": "price",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_customer",
+    "target_table": "tbl_customer",
+    "columns": [
+      {
+        "src": "customer_id",
+        "dst": "customer_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "customer_name",
+        "dst": "customer_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "new_customer_name",
+        "dst": "new_customer_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "contact_number",
+        "dst": "contact_number",
+        "type_convert": "auto"
+      },
+      {
+        "src": "gst_no",
+        "dst": "gst_no",
+        "type_convert": "auto"
+      },
+      {
+        "src": "email_id",
+        "dst": "email_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "address",
+        "dst": "address",
+        "type_convert": "auto"
+      },
+      {
+        "src": "is_verified",
+        "dst": "is_verified",
+        "type_convert": "auto"
+      },
+      {
+        "src": "active",
+        "dst": "active",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_customer_activity",
+    "target_table": "tbl_customer",
+    "columns": [
+      {
+        "src": "activity_id",
+        "dst": "active",
+        "type_convert": "auto"
+      },
+      {
+        "src": "customer_id",
+        "dst": "customer_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "activity_title",
+        "dst": "active",
+        "type_convert": "auto"
+      },
+      {
+        "src": "activity_by",
+        "dst": "active",
+        "type_convert": "auto"
+      },
+      {
+        "src": "activity_date",
+        "dst": "active",
+        "type_convert": "auto"
+      },
+      {
+        "src": "activity_time",
+        "dst": "active",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_customer_mail",
+    "target_table": "tbl_customer",
+    "columns": [
+      {
+        "src": "customer_mail_id",
+        "dst": "customer_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "customer_name",
+        "dst": "customer_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "mail_date",
+        "dst": "email_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "mail_subject",
+        "dst": "email_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "mail_body",
+        "dst": "email_id",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_customer_todo",
+    "target_table": "tbl_customer",
+    "columns": [
+      {
+        "src": "cust_todo_id",
+        "dst": "customer_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "customer_site_id",
+        "dst": "customer_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "user",
+        "dst": "customer_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "todo_date",
+        "dst": "customer_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "time",
+        "dst": "active",
+        "type_convert": "auto"
+      },
+      {
+        "src": "venue",
+        "dst": "is_verified",
+        "type_convert": "auto"
+      },
+      {
+        "src": "activity_id",
+        "dst": "active",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_dbg_calculation",
+    "target_table": "tbl_designation",
+    "columns": [
+      {
+        "src": "dbg_id",
+        "dst": "designation_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "dbg_calculation",
+        "dst": "designation_id",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_document_master",
+    "target_table": "tbl_payment_term",
+    "columns": [
+      {
+        "src": "document_id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "document_name",
+        "dst": "term_name",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_drive_capacity",
+    "target_table": "tbl_person_capacity",
+    "columns": [
+      {
+        "src": "drive_capacity_id",
+        "dst": "capacity_type_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "drive_capacity",
+        "dst": "capacity_type_id",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_drive_make",
+    "target_table": "tbl_elevator_make",
+    "columns": [
+      {
+        "src": "drive_make_id",
+        "dst": "id",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_employee",
+    "target_table": "tbl_employee",
+    "columns": [
+      {
+        "src": "employee_id",
+        "dst": "employee_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "employee_name",
+        "dst": "employee_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "contact_number",
+        "dst": "contact_number",
+        "type_convert": "auto"
+      },
+      {
+        "src": "email_id",
+        "dst": "email_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "address",
+        "dst": "address",
+        "type_convert": "auto"
+      },
+      {
+        "src": "dob",
+        "dst": "dob",
+        "type_convert": "auto"
+      },
+      {
+        "src": "joining_date",
+        "dst": "joining_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "role_id",
+        "dst": "role_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "username",
+        "dst": "username",
+        "type_convert": "auto"
+      },
+      {
+        "src": "password",
+        "dst": "password",
+        "type_convert": "auto"
+      },
+      {
+        "src": "emp_photo",
+        "dst": "emp_photo",
+        "type_convert": "auto"
+      },
+      {
+        "src": "active",
+        "dst": "active",
+        "type_convert": "auto"
+      },
+      {
+        "src": "employee_code",
+        "dst": "employee_code",
+        "type_convert": "auto"
+      },
+      {
+        "src": "employee_sign",
+        "dst": "employee_sign",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_enquiry",
+    "target_table": "tbl_enquiry",
+    "columns": [
+      {
+        "src": "enquiry_id",
+        "dst": "enquiry_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "enq_date",
+        "dst": "enq_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "lead_id",
+        "dst": "lead_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "type_of_lift",
+        "dst": "type_of_lift",
+        "type_convert": "auto"
+      },
+      {
+        "src": "lift_type",
+        "dst": "lift_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "cabin_type",
+        "dst": "cabin_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "no_of_lift",
+        "dst": "no_of_lift",
+        "type_convert": "auto"
+      },
+      {
+        "src": "capacity_term",
+        "dst": "capacity_term",
+        "type_convert": "auto"
+      },
+      {
+        "src": "person_capacity",
+        "dst": "person_capacity",
+        "type_convert": "auto"
+      },
+      {
+        "src": "kg_capacity",
+        "dst": "person_capacity",
+        "type_convert": "auto"
+      },
+      {
+        "src": "no_of_stops",
+        "dst": "no_of_stops",
+        "type_convert": "auto"
+      },
+      {
+        "src": "no_of_openings",
+        "dst": "no_of_openings",
+        "type_convert": "auto"
+      },
+      {
+        "src": "no_of_floors",
+        "dst": "no_of_floors",
+        "type_convert": "auto"
+      },
+      {
+        "src": "park_floor",
+        "dst": "park_floor",
+        "type_convert": "auto"
+      },
+      {
+        "src": "floors_designations",
+        "dst": "floors_designations",
+        "type_convert": "auto"
+      },
+      {
+        "src": "req_machine_room",
+        "dst": "req_machine_room",
+        "type_convert": "auto"
+      },
+      {
+        "src": "shafts_width",
+        "dst": "shafts_width",
+        "type_convert": "auto"
+      },
+      {
+        "src": "shafts_depth",
+        "dst": "shafts_depth",
+        "type_convert": "auto"
+      },
+      {
+        "src": "project_rate",
+        "dst": "project_rate",
+        "type_convert": "auto"
+      },
+      {
+        "src": "project_stage",
+        "dst": "project_stage",
+        "type_convert": "auto"
+      },
+      {
+        "src": "build_type",
+        "dst": "build_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "req_machine_width",
+        "dst": "req_machine_width",
+        "type_convert": "auto"
+      },
+      {
+        "src": "req_machine_depth",
+        "dst": "req_machine_depth",
+        "type_convert": "auto"
+      },
+      {
+        "src": "car_internal_width",
+        "dst": "car_internal_width",
+        "type_convert": "auto"
+      },
+      {
+        "src": "car_internal_depth",
+        "dst": "car_internal_depth",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_fastener",
+    "target_table": "tbl_fastener",
+    "columns": [
+      {
+        "src": "id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "fastener_name",
+        "dst": "fastener_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "floors",
+        "dst": "floors",
+        "type_convert": "auto"
+      },
+      {
+        "src": "prize",
+        "dst": "price",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_generated_boq",
+    "target_table": "tbl_designation",
+    "columns": [
+      {
+        "src": "generate_boq_id",
+        "dst": "designation_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quatation_id",
+        "dst": "designation_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "lead_id",
+        "dst": "designation_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "material_id",
+        "dst": "designation_id",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_governor_rope",
+    "target_table": "tbl_governor_rope",
+    "columns": [
+      {
+        "src": "id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "governor_name",
+        "dst": "governor_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "prize",
+        "dst": "prize",
+        "type_convert": "auto"
+      },
+      {
+        "src": "floor",
+        "dst": "floor_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quantity",
+        "dst": "quantity",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_guide_rail",
+    "target_table": "tbl_mod_quot_detail",
+    "columns": [
+      {
+        "src": "Id",
+        "dst": "mod_quot_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "name",
+        "dst": "material_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "prize",
+        "dst": "rate",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_harnes",
+    "target_table": "tbl_harness",
+    "columns": [
+      {
+        "src": "harnes_id",
+        "dst": "harness_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "harnes_name",
+        "dst": "harness_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "harnes_prize",
+        "dst": "harness_price",
+        "type_convert": "auto"
+      },
+      {
+        "src": "floors",
+        "dst": "floors",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_imperforate",
+    "target_table": "tbl_routes",
+    "columns": [
+      {
+        "src": "Id",
+        "dst": "route_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "name",
+        "dst": "route_name",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_invoice",
+    "target_table": "tbl_ni_invoice",
+    "columns": [
+      {
+        "src": "invoice_id",
+        "dst": "invoice_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "invoice_no",
+        "dst": "invoice_no",
+        "type_convert": "auto"
+      },
+      {
+        "src": "invoice_date",
+        "dst": "invoice_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_no",
+        "dst": "job_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "sac_code",
+        "dst": "sac_code",
+        "type_convert": "auto"
+      },
+      {
+        "src": "base_amt",
+        "dst": "base_amt",
+        "type_convert": "auto"
+      },
+      {
+        "src": "cgst_amt",
+        "dst": "cgst_amt",
+        "type_convert": "auto"
+      },
+      {
+        "src": "sgst_amt",
+        "dst": "sgst_amt",
+        "type_convert": "auto"
+      },
+      {
+        "src": "total_amt",
+        "dst": "total_amt",
+        "type_convert": "auto"
+      },
+      {
+        "src": "pay_for",
+        "dst": "pay_for",
+        "type_convert": "auto"
+      },
+      {
+        "src": "is_cleared",
+        "dst": "is_cleared",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_job",
+    "target_table": "tbl_ni_job",
+    "columns": [
+      {
+        "src": "job_id",
+        "dst": "job_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "lead_id",
+        "dst": "lead_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quat_id",
+        "dst": "ni_quotation_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "customer_id",
+        "dst": "customer_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "site_id",
+        "dst": "site_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_no",
+        "dst": "job_no",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_type",
+        "dst": "job_type_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "start_date",
+        "dst": "start_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "sales_executive_id",
+        "dst": "sales_executive_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_amount",
+        "dst": "job_amount",
+        "type_convert": "auto"
+      },
+      {
+        "src": "deal_date",
+        "dst": "deal_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_lift_detail",
+        "dst": "job_lift_detail",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_status",
+        "dst": "job_status",
+        "type_convert": "auto"
+      },
+      {
+        "src": "is_handover",
+        "dst": "is_handover",
+        "type_convert": "auto"
+      },
+      {
+        "src": "handover_date",
+        "dst": "handover_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "pwd_status",
+        "dst": "pwd_status",
+        "type_convert": "auto"
+      },
+      {
+        "src": "pwd_act_date",
+        "dst": "pwd_act_date",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_job_activity",
+    "target_table": "tbl_job_activity_type",
+    "columns": [
+      {
+        "src": "job_activity_id",
+        "dst": "job_activity_type_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_activity_type",
+        "dst": "job_activity_type_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "activity_date",
+        "dst": "activity_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "activity_title",
+        "dst": "activity_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "activity_description",
+        "dst": "description",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_service",
+        "dst": "job_activity_type_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_type_work",
+        "dst": "job_activity_type_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_activity_by",
+        "dst": "job_activity_type_id",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_job_activity_type",
+    "target_table": "tbl_job_activity_type",
+    "columns": [
+      {
+        "src": "job_activity_type_id",
+        "dst": "job_activity_type_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_activity_type",
+        "dst": "job_activity_type_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "type",
+        "dst": "job_activity_type_id",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_job_payment",
+    "target_table": "tbl_ni_job_payment",
+    "columns": [
+      {
+        "src": "payment_id",
+        "dst": "payment_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_id",
+        "dst": "job_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "payment_date",
+        "dst": "payment_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "invoice_no",
+        "dst": "invoice_no",
+        "type_convert": "auto"
+      },
+      {
+        "src": "pay_for",
+        "dst": "pay_for",
+        "type_convert": "auto"
+      },
+      {
+        "src": "payment_type",
+        "dst": "payment_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "cheque_no",
+        "dst": "cheque_no",
+        "type_convert": "auto"
+      },
+      {
+        "src": "bank_name",
+        "dst": "bank_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "branch_name",
+        "dst": "branch_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "amount_paid",
+        "dst": "amount_paid",
+        "type_convert": "auto"
+      },
+      {
+        "src": "payment_cleared",
+        "dst": "payment_cleared",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_landing_door_open_side",
+    "target_table": "tbl_landing_door_type",
+    "columns": [
+      {
+        "src": "door_open_id",
+        "dst": "door_type_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "door_open_side",
+        "dst": "door_type_id",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_landing_door_subtype",
+    "target_table": "tbl_landing_door_subtype",
+    "columns": [
+      {
+        "src": "id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "name",
+        "dst": "name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "operator_type",
+        "dst": "operator_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "prize",
+        "dst": "prize",
+        "type_convert": "auto"
+      },
+      {
+        "src": "main_door_type",
+        "dst": "main_door_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "size",
+        "dst": "size",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_landing_door_type",
+    "target_table": "tbl_landing_door_type",
+    "columns": [
+      {
+        "src": "door_type_id",
+        "dst": "door_type_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "door_type",
+        "dst": "door_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "operator_type",
+        "dst": "operator_type",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_lead_mail",
+    "target_table": "tbl_lead_stage",
+    "columns": [
+      {
+        "src": "lead_mail_id",
+        "dst": "stage_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "customer_name",
+        "dst": "stage_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "mail_date",
+        "dst": "stage_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "mail_body",
+        "dst": "stage_id",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_lead_management",
+    "target_table": "tbl_lead_stage",
+    "columns": [
+      {
+        "src": "lead_id",
+        "dst": "stage_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "site_id",
+        "dst": "stage_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "actvity_date",
+        "dst": "stage_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "actvity_time",
+        "dst": "stage_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "lead_stage",
+        "dst": "stage_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "status",
+        "dst": "stage_id",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_lead_stage",
+    "target_table": "tbl_lead_stage",
+    "columns": [
+      {
+        "src": "stage_id",
+        "dst": "stage_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "stage_name",
+        "dst": "stage_name",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_lead_status",
+    "target_table": "lead_status",
+    "columns": [
+      {
+        "src": "lead_status_id",
+        "dst": "status_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "status_name",
+        "dst": "status_name",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_leads",
+    "target_table": "tbl_load",
+    "columns": [
+      {
+        "src": "lead_id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "lead_date",
+        "dst": "load_amount",
+        "type_convert": "auto"
+      },
+      {
+        "src": "lead_name",
+        "dst": "load_amount",
+        "type_convert": "auto"
+      },
+      {
+        "src": "company_name",
+        "dst": "load_amount",
+        "type_convert": "auto"
+      },
+      {
+        "src": "email_id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "lead_type",
+        "dst": "load_amount",
+        "type_convert": "auto"
+      },
+      {
+        "src": "lead_stage",
+        "dst": "load_amount",
+        "type_convert": "auto"
+      },
+      {
+        "src": "reason",
+        "dst": "description",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_lift_capacity",
+    "target_table": "tbl_lift_quantity",
+    "columns": [
+      {
+        "src": "capacity_id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "unit",
+        "dst": "quantity",
+        "type_convert": "auto"
+      },
+      {
+        "src": "capacity",
+        "dst": "quantity",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_lift_type",
+    "target_table": "tbl_air_type",
+    "columns": [
+      {
+        "src": "lift_type_id",
+        "dst": "id",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_lop",
+    "target_table": "tbl_lop_type",
+    "columns": [
+      {
+        "src": "id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "lop_name",
+        "dst": "lop_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "lop_type",
+        "dst": "operator_type",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_lop_main",
+    "target_table": "tbl_load",
+    "columns": [
+      {
+        "src": "id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "lop_name",
+        "dst": "load_amount",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_machine_capacity",
+    "target_table": "tbl_person_capacity",
+    "columns": [
+      {
+        "src": "machine_capacity_id",
+        "dst": "capacity_type_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "machine_capacity",
+        "dst": "capacity_type_id",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_machine_room",
+    "target_table": "tbl_machine_room",
+    "columns": [
+      {
+        "src": "machine_room_id",
+        "dst": "machine_room_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "req_machine_room",
+        "dst": "machine_room_name",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_machine_type",
+    "target_table": "tbl_cabin_type",
+    "columns": [
+      {
+        "src": "machine_type_id",
+        "dst": "cabintype",
+        "type_convert": "auto"
+      },
+      {
+        "src": "machine_type",
+        "dst": "cabintype",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_main_rope",
+    "target_table": "tbl_wire_rope",
+    "columns": [
+      {
+        "src": "Id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "name",
+        "dst": "wire_rope_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "prize",
+        "dst": "price",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_material_detail",
+    "target_table": "tbl_other_material_main",
+    "columns": [
+      {
+        "src": "material_id",
+        "dst": "material_main_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "material_type",
+        "dst": "material_main_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "material_unit",
+        "dst": "material_main_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "rate",
+        "dst": "active",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_material_mode",
+    "target_table": "tbl_other_material_main",
+    "columns": [
+      {
+        "src": "id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "name",
+        "dst": "active",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_mod_job",
+    "target_table": "tbl_amc_job",
+    "columns": [
+      {
+        "src": "job_id",
+        "dst": "job_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "lead_id",
+        "dst": "lead_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "customer_id",
+        "dst": "customer_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "site_id",
+        "dst": "site_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_no",
+        "dst": "job_no",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_type",
+        "dst": "job_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "start_date",
+        "dst": "start_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "sales_executive_id",
+        "dst": "sales_executive_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_amount",
+        "dst": "job_amount",
+        "type_convert": "auto"
+      },
+      {
+        "src": "deal_date",
+        "dst": "deal_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_lift_detail",
+        "dst": "job_lift_detail",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_status",
+        "dst": "job_status",
+        "type_convert": "auto"
+      },
+      {
+        "src": "is_handover",
+        "dst": "is_new",
+        "type_convert": "auto"
+      },
+      {
+        "src": "handover_date",
+        "dst": "end_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "pwd_status",
+        "dst": "status",
+        "type_convert": "auto"
+      },
+      {
+        "src": "pwd_act_date",
+        "dst": "deal_date",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_mod_job_activity",
+    "target_table": "tbl_amc_job_activity",
+    "columns": [
+      {
+        "src": "job_activity_id",
+        "dst": "job_activity_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_no",
+        "dst": "job_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_activity_type",
+        "dst": "job_activity_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "activity_date",
+        "dst": "activity_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "activity_title",
+        "dst": "activity_time",
+        "type_convert": "auto"
+      },
+      {
+        "src": "activity_description",
+        "dst": "activity_description",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_service",
+        "dst": "job_service",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_type_work",
+        "dst": "job_type_work",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_activity_by",
+        "dst": "job_activity_by",
+        "type_convert": "auto"
+      },
+      {
+        "src": "remark",
+        "dst": "remark",
+        "type_convert": "auto"
+      },
+      {
+        "src": "mail_sent",
+        "dst": "mail_sent",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_mod_quot",
+    "target_table": "tbl_mod_quot",
+    "columns": [
+      {
+        "src": "mod_quot_id",
+        "dst": "mod_quot_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quatation_no",
+        "dst": "quatation_no",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quatation_date",
+        "dst": "quatation_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_id",
+        "dst": "job_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "note",
+        "dst": "note",
+        "type_convert": "auto"
+      },
+      {
+        "src": "gst",
+        "dst": "gst",
+        "type_convert": "auto"
+      },
+      {
+        "src": "work_period",
+        "dst": "work_period_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "is_final",
+        "dst": "is_final",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quot_final_date",
+        "dst": "quot_final_date",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_mod_quot_detail",
+    "target_table": "tbl_mod_quot_detail",
+    "columns": [
+      {
+        "src": "mod_quot_detail_id",
+        "dst": "mod_quot_detail_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "mod_quot_id",
+        "dst": "mod_quot_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "material_name",
+        "dst": "material_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "hsn",
+        "dst": "hsn",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quantity",
+        "dst": "quantity",
+        "type_convert": "auto"
+      },
+      {
+        "src": "rate",
+        "dst": "rate",
+        "type_convert": "auto"
+      },
+      {
+        "src": "amount",
+        "dst": "amount",
+        "type_convert": "auto"
+      },
+      {
+        "src": "guarantee",
+        "dst": "guarantee",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_model",
+    "target_table": "tbl_load",
+    "columns": [
+      {
+        "src": "model_id",
+        "dst": "id",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_modern_quot",
+    "target_table": "tbl_modern_quot",
+    "columns": [
+      {
+        "src": "modern_quot_id",
+        "dst": "modern_quot_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quatation_no",
+        "dst": "quatation_no",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quatation_date",
+        "dst": "quatation_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "lead_id",
+        "dst": "lead_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_id",
+        "dst": "job_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "note",
+        "dst": "note",
+        "type_convert": "auto"
+      },
+      {
+        "src": "gst",
+        "dst": "gst",
+        "type_convert": "auto"
+      },
+      {
+        "src": "work_period",
+        "dst": "work_period_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "amount",
+        "dst": "amount",
+        "type_convert": "auto"
+      },
+      {
+        "src": "amount_with_gst",
+        "dst": "amount_with_gst",
+        "type_convert": "auto"
+      },
+      {
+        "src": "is_final",
+        "dst": "is_final",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quot_final_date",
+        "dst": "quot_final_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "gst_applicable",
+        "dst": "gst_applicable",
+        "type_convert": "auto"
+      },
+      {
+        "src": "gst_percentage",
+        "dst": "gst_percentage",
+        "type_convert": "auto"
+      },
+      {
+        "src": "subtotal",
+        "dst": "subtotal",
+        "type_convert": "auto"
+      },
+      {
+        "src": "gst_amount",
+        "dst": "gst_amount",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_modern_quot_detail",
+    "target_table": "tbl_modern_quot_detail",
+    "columns": [
+      {
+        "src": "mod_quot_detail_id",
+        "dst": "mod_quot_detail_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "mod_quot_id",
+        "dst": "mod_quot_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "material_name",
+        "dst": "material_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "hsn",
+        "dst": "hsn",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quantity",
+        "dst": "quantity",
+        "type_convert": "auto"
+      },
+      {
+        "src": "rate",
+        "dst": "rate",
+        "type_convert": "auto"
+      },
+      {
+        "src": "amount",
+        "dst": "amount",
+        "type_convert": "auto"
+      },
+      {
+        "src": "guarantee",
+        "dst": "guarantee",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_motor_type",
+    "target_table": "tbl_car_door_type",
+    "columns": [
+      {
+        "src": "motor_type_id",
+        "dst": "operator_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "motor_type",
+        "dst": "operator_type",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_ms_swing",
+    "target_table": "tbl_permission",
+    "columns": [
+      {
+        "src": "Id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "name",
+        "dst": "module_name",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_ms_telephonic",
+    "target_table": "tbl_site_expense",
+    "columns": [
+      {
+        "src": "Id",
+        "dst": "expense_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "name",
+        "dst": "amount",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_new_counter_weight",
+    "target_table": "tbl_new_counter_weight",
+    "columns": [
+      {
+        "src": "id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "new_counter_weight_name",
+        "dst": "new_counter_weight_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quantity",
+        "dst": "quantity",
+        "type_convert": "auto"
+      },
+      {
+        "src": "prize",
+        "dst": "price",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_new_leads",
+    "target_table": "tbl_new_leads",
+    "columns": [
+      {
+        "src": "lead_id",
+        "dst": "lead_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "lead_date",
+        "dst": "lead_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "activity_by",
+        "dst": "activity_by",
+        "type_convert": "auto"
+      },
+      {
+        "src": "lead_source",
+        "dst": "lead_source",
+        "type_convert": "auto"
+      },
+      {
+        "src": "lead_type",
+        "dst": "lead_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "lead_company_name",
+        "dst": "lead_company_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "salutations",
+        "dst": "salutations",
+        "type_convert": "auto"
+      },
+      {
+        "src": "salutations2",
+        "dst": "salutations2",
+        "type_convert": "auto"
+      },
+      {
+        "src": "customer_name",
+        "dst": "customer_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "customer_name2",
+        "dst": "customer_name2",
+        "type_convert": "auto"
+      },
+      {
+        "src": "designation",
+        "dst": "designation",
+        "type_convert": "auto"
+      },
+      {
+        "src": "designation2",
+        "dst": "designation2",
+        "type_convert": "auto"
+      },
+      {
+        "src": "email_id",
+        "dst": "email_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "email_id2",
+        "dst": "email_id2",
+        "type_convert": "auto"
+      },
+      {
+        "src": "country_code",
+        "dst": "country_code",
+        "type_convert": "auto"
+      },
+      {
+        "src": "contact_no",
+        "dst": "contact_no",
+        "type_convert": "auto"
+      },
+      {
+        "src": "contact_no2",
+        "dst": "contact_no",
+        "type_convert": "auto"
+      },
+      {
+        "src": "contact_no1",
+        "dst": "contact_no",
+        "type_convert": "auto"
+      },
+      {
+        "src": "address",
+        "dst": "address",
+        "type_convert": "auto"
+      },
+      {
+        "src": "site_name",
+        "dst": "site_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "site_address",
+        "dst": "site_address",
+        "type_convert": "auto"
+      },
+      {
+        "src": "lead_stage",
+        "dst": "lead_stage",
+        "type_convert": "auto"
+      },
+      {
+        "src": "status",
+        "dst": "status",
+        "type_convert": "auto"
+      },
+      {
+        "src": "reason",
+        "dst": "reason",
+        "type_convert": "auto"
+      },
+      {
+        "src": "is_send_quotation",
+        "dst": "is_send_quotation",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quatation_id",
+        "dst": "quatation_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "amc_quatation_id",
+        "dst": "amc_quatation_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "mod_quot_id",
+        "dst": "mod_quot_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "oncall_quot_id",
+        "dst": "oncall_quot_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "expiry_date",
+        "dst": "expiry_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "place",
+        "dst": "lead_source",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_ni_job",
+    "target_table": "tbl_ni_job",
+    "columns": [
+      {
+        "src": "job_id",
+        "dst": "job_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "lead_id",
+        "dst": "lead_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "customer_id",
+        "dst": "customer_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "site_id",
+        "dst": "site_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_no",
+        "dst": "job_no",
+        "type_convert": "auto"
+      },
+      {
+        "src": "customer_gst_no",
+        "dst": "customer_gst_no",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_type",
+        "dst": "job_type_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "start_date",
+        "dst": "start_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "sales_executive_id",
+        "dst": "sales_executive_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "service_engineer_id",
+        "dst": "service_engineer_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_amount",
+        "dst": "job_amount",
+        "type_convert": "auto"
+      },
+      {
+        "src": "deal_date",
+        "dst": "deal_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_lift_detail",
+        "dst": "job_lift_detail",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_status",
+        "dst": "job_status",
+        "type_convert": "auto"
+      },
+      {
+        "src": "is_handover",
+        "dst": "is_handover",
+        "type_convert": "auto"
+      },
+      {
+        "src": "handover_date",
+        "dst": "handover_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "pwd_status",
+        "dst": "pwd_status",
+        "type_convert": "auto"
+      },
+      {
+        "src": "pwd_act_date",
+        "dst": "pwd_act_date",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_office_activity",
+    "target_table": "tbl_office_activity",
+    "columns": [
+      {
+        "src": "id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "purpose",
+        "dst": "purpose",
+        "type_convert": "auto"
+      },
+      {
+        "src": "todo_date",
+        "dst": "todo_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "status",
+        "dst": "status",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_oncall_invoice",
+    "target_table": "tbl_ni_invoice",
+    "columns": [
+      {
+        "src": "oc_invoice_id",
+        "dst": "invoice_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "invoice_no",
+        "dst": "invoice_no",
+        "type_convert": "auto"
+      },
+      {
+        "src": "oncall_quot_id",
+        "dst": "ni_quotation_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "invoice_date",
+        "dst": "invoice_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "sac_code",
+        "dst": "sac_code",
+        "type_convert": "auto"
+      },
+      {
+        "src": "base_amt",
+        "dst": "base_amt",
+        "type_convert": "auto"
+      },
+      {
+        "src": "cgst_amt",
+        "dst": "cgst_amt",
+        "type_convert": "auto"
+      },
+      {
+        "src": "sgst_amt",
+        "dst": "sgst_amt",
+        "type_convert": "auto"
+      },
+      {
+        "src": "total_amt",
+        "dst": "total_amt",
+        "type_convert": "auto"
+      },
+      {
+        "src": "is_cleared",
+        "dst": "is_cleared",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_oncall_payment",
+    "target_table": "tbl_oncall_quot",
+    "columns": [
+      {
+        "src": "oncall_payment_id",
+        "dst": "oncall_quot_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "oncall_quot_id",
+        "dst": "oncall_quot_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "invoice_no",
+        "dst": "quatation_no",
+        "type_convert": "auto"
+      },
+      {
+        "src": "payment_date",
+        "dst": "quatation_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "payment_type",
+        "dst": "amount",
+        "type_convert": "auto"
+      },
+      {
+        "src": "cheque_no",
+        "dst": "quatation_no",
+        "type_convert": "auto"
+      },
+      {
+        "src": "bank_name",
+        "dst": "quatation_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "branch_name",
+        "dst": "quatation_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "amount_paid",
+        "dst": "amount",
+        "type_convert": "auto"
+      },
+      {
+        "src": "payment_cleared",
+        "dst": "amount",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_oncall_quot",
+    "target_table": "tbl_oncall_quot",
+    "columns": [
+      {
+        "src": "oncall_quot_id",
+        "dst": "oncall_quot_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quatation_no",
+        "dst": "quatation_no",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quatation_date",
+        "dst": "quatation_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "lead_id",
+        "dst": "lead_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "amount",
+        "dst": "amount",
+        "type_convert": "auto"
+      },
+      {
+        "src": "gst",
+        "dst": "gst",
+        "type_convert": "auto"
+      },
+      {
+        "src": "amount_with_gst",
+        "dst": "amount_with_gst",
+        "type_convert": "auto"
+      },
+      {
+        "src": "is_final",
+        "dst": "is_final",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quot_final_date",
+        "dst": "quot_final_date",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_oncall_quot_detail",
+    "target_table": "tbl_oncall_quot_detail",
+    "columns": [
+      {
+        "src": "oncall_quot_detail_id",
+        "dst": "oncall_quot_detail_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "oncall_quot_id",
+        "dst": "oncall_quot_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "material_name",
+        "dst": "material_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quantity",
+        "dst": "quantity",
+        "type_convert": "auto"
+      },
+      {
+        "src": "rate",
+        "dst": "rate",
+        "type_convert": "auto"
+      },
+      {
+        "src": "amount",
+        "dst": "amount",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_operator_elevator",
+    "target_table": "tbl_operator_elevator",
+    "columns": [
+      {
+        "src": "id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "name",
+        "dst": "name",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_other_material",
+    "target_table": "tbl_other_material",
+    "columns": [
+      {
+        "src": "id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "operator_type",
+        "dst": "operator_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "material_type",
+        "dst": "other_material_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "prize",
+        "dst": "price",
+        "type_convert": "auto"
+      },
+      {
+        "src": "lift_type",
+        "dst": "capacity_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quantity",
+        "dst": "quantity",
+        "type_convert": "auto"
+      },
+      {
+        "src": "floors",
+        "dst": "floors",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_overspeed",
+    "target_table": "tbl_speed",
+    "columns": [
+      {
+        "src": "Id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "name",
+        "dst": "value",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_overspeed_governor",
+    "target_table": "tbl_governor_rope",
+    "columns": [
+      {
+        "src": "id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "name",
+        "dst": "governor_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "prize",
+        "dst": "prize",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_purchase_order",
+    "target_table": "tbl_customer",
+    "columns": [
+      {
+        "src": "po_id",
+        "dst": "customer_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "po_no",
+        "dst": "gst_no",
+        "type_convert": "auto"
+      },
+      {
+        "src": "generated_key",
+        "dst": "lead_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "lead_id",
+        "dst": "lead_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "vendor_id",
+        "dst": "lead_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "material_id",
+        "dst": "email_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "order_date",
+        "dst": "customer_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "material_name",
+        "dst": "customer_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quantity",
+        "dst": "active",
+        "type_convert": "auto"
+      },
+      {
+        "src": "is_deliverd",
+        "dst": "is_verified",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_pwd_doc",
+    "target_table": "tbl_todo",
+    "columns": [
+      {
+        "src": "pwd_doc_id",
+        "dst": "todo_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "status",
+        "dst": "todo_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "pwd_act_date",
+        "dst": "todo_date",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_quatation",
+    "target_table": "tbl_amc_quatation",
+    "columns": [
+      {
+        "src": "quatation_id",
+        "dst": "amc_quatation_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quatation_no",
+        "dst": "quatation_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quatation_date",
+        "dst": "quatation_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quatation_edition",
+        "dst": "quatation_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "lead_id",
+        "dst": "lead_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "enquiry_id",
+        "dst": "enquiry_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "customer_id",
+        "dst": "customer_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "site_id",
+        "dst": "site_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "lift_type",
+        "dst": "to_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "capacity",
+        "dst": "created_by",
+        "type_convert": "auto"
+      },
+      {
+        "src": "speed",
+        "dst": "is_revised",
+        "type_convert": "auto"
+      },
+      {
+        "src": "car_travel",
+        "dst": "payment_term",
+        "type_convert": "auto"
+      },
+      {
+        "src": "no_of_stops",
+        "dst": "no_of_elevator",
+        "type_convert": "auto"
+      },
+      {
+        "src": "no_of_openings",
+        "dst": "no_of_services",
+        "type_convert": "auto"
+      },
+      {
+        "src": "no_of_floors",
+        "dst": "no_of_elevator",
+        "type_convert": "auto"
+      },
+      {
+        "src": "floors_designations",
+        "dst": "is_final_ordinary",
+        "type_convert": "auto"
+      },
+      {
+        "src": "cabin_type",
+        "dst": "quatation_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "cabin_flooring",
+        "dst": "is_final_ordinary",
+        "type_convert": "auto"
+      },
+      {
+        "src": "cabin_ceiling",
+        "dst": "combined_enquiry",
+        "type_convert": "auto"
+      },
+      {
+        "src": "cabin_air_system",
+        "dst": "combined_enquiry",
+        "type_convert": "auto"
+      },
+      {
+        "src": "cabin_color",
+        "dst": "amount_comp",
+        "type_convert": "auto"
+      },
+      {
+        "src": "light_fitting",
+        "dst": "is_final",
+        "type_convert": "auto"
+      },
+      {
+        "src": "car_enterance",
+        "dst": "payment_term",
+        "type_convert": "auto"
+      },
+      {
+        "src": "car_enterance_subtype",
+        "dst": "created_by",
+        "type_convert": "auto"
+      },
+      {
+        "src": "landing_enterance",
+        "dst": "payment_term",
+        "type_convert": "auto"
+      },
+      {
+        "src": "landing_subtype",
+        "dst": "amount_ordinary",
+        "type_convert": "auto"
+      },
+      {
+        "src": "shafts_width",
+        "dst": "site_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "shafts_depth",
+        "dst": "status",
+        "type_convert": "auto"
+      },
+      {
+        "src": "req_machine_room_width",
+        "dst": "forecast_month",
+        "type_convert": "auto"
+      },
+      {
+        "src": "req_machine_room_depth",
+        "dst": "is_final_comp",
+        "type_convert": "auto"
+      },
+      {
+        "src": "fastener_type",
+        "dst": "forecast_month",
+        "type_convert": "auto"
+      },
+      {
+        "src": "machine_make",
+        "dst": "combined_enquiry",
+        "type_convert": "auto"
+      },
+      {
+        "src": "machine_capacity",
+        "dst": "combined_enquiry",
+        "type_convert": "auto"
+      },
+      {
+        "src": "req_drive",
+        "dst": "from_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "req_drive_capacity",
+        "dst": "type_contract",
+        "type_convert": "auto"
+      },
+      {
+        "src": "main_supply_system",
+        "dst": "payment_term",
+        "type_convert": "auto"
+      },
+      {
+        "src": "auxl_supply_system",
+        "dst": "amount_semicomp",
+        "type_convert": "auto"
+      },
+      {
+        "src": "control_panel",
+        "dst": "type_contract",
+        "type_convert": "auto"
+      },
+      {
+        "src": "control_panel_type",
+        "dst": "type_contract",
+        "type_convert": "auto"
+      },
+      {
+        "src": "wiring_harness",
+        "dst": "is_final_ordinary",
+        "type_convert": "auto"
+      },
+      {
+        "src": "VFD_main_drive",
+        "dst": "from_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "door_operator",
+        "dst": "no_of_elevator",
+        "type_convert": "auto"
+      },
+      {
+        "src": "main_machine_set",
+        "dst": "quatation_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "car_rails",
+        "dst": "is_revised",
+        "type_convert": "auto"
+      },
+      {
+        "src": "counter_weight_rails",
+        "dst": "amount_ordinary",
+        "type_convert": "auto"
+      },
+      {
+        "src": "wire_rope",
+        "dst": "is_revised",
+        "type_convert": "auto"
+      },
+      {
+        "src": "ss_sheet",
+        "dst": "gst_semi",
+        "type_convert": "auto"
+      },
+      {
+        "src": "signals",
+        "dst": "is_final",
+        "type_convert": "auto"
+      },
+      {
+        "src": "dbg_calculation",
+        "dst": "amc_quatation_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "car_internal_width",
+        "dst": "quot_final_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "car_internal_depth",
+        "dst": "quot_final_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "car_internal_height",
+        "dst": "is_final_semicomp",
+        "type_convert": "auto"
+      },
+      {
+        "src": "standard_features",
+        "dst": "status",
+        "type_convert": "auto"
+      },
+      {
+        "src": "payment_terms",
+        "dst": "payment_term",
+        "type_convert": "auto"
+      },
+      {
+        "src": "warranty_period",
+        "dst": "payment_term",
+        "type_convert": "auto"
+      },
+      {
+        "src": "rate",
+        "dst": "from_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "lift_qnty",
+        "dst": "forecast_month",
+        "type_convert": "auto"
+      },
+      {
+        "src": "pwd_including",
+        "dst": "is_final_ordinary",
+        "type_convert": "auto"
+      },
+      {
+        "src": "ard_device",
+        "dst": "is_revised",
+        "type_convert": "auto"
+      },
+      {
+        "src": "pwd_amt",
+        "dst": "to_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "power_backup",
+        "dst": "type_contract",
+        "type_convert": "auto"
+      },
+      {
+        "src": "overload_device",
+        "dst": "no_of_services",
+        "type_convert": "auto"
+      },
+      {
+        "src": "fabricated_structure",
+        "dst": "forecast_month",
+        "type_convert": "auto"
+      },
+      {
+        "src": "beam_amt",
+        "dst": "from_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "duplex_amt",
+        "dst": "type_contract",
+        "type_convert": "auto"
+      },
+      {
+        "src": "telephonic_amt",
+        "dst": "type_contract",
+        "type_convert": "auto"
+      },
+      {
+        "src": "gsm_amt",
+        "dst": "from_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "number_lock_amt",
+        "dst": "customer_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "thumb_amt",
+        "dst": "to_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "pit_depth",
+        "dst": "to_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "bamboo_scaf_amt",
+        "dst": "amount_semicomp",
+        "type_convert": "auto"
+      },
+      {
+        "src": "scaf_including",
+        "dst": "is_final_ordinary",
+        "type_convert": "auto"
+      },
+      {
+        "src": "electrical_work_amt",
+        "dst": "quot_final_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "final_amount",
+        "dst": "quot_final_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "discount",
+        "dst": "amount_comp",
+        "type_convert": "auto"
+      },
+      {
+        "src": "status",
+        "dst": "status",
+        "type_convert": "auto"
+      },
+      {
+        "src": "gst_show",
+        "dst": "gst_no",
+        "type_convert": "auto"
+      },
+      {
+        "src": "is_final",
+        "dst": "is_final",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quot_final_date",
+        "dst": "quot_final_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "installation_amt",
+        "dst": "quatation_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "transport_amt",
+        "dst": "forecast_month",
+        "type_convert": "auto"
+      },
+      {
+        "src": "load_amt",
+        "dst": "lead_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "load_per_amt",
+        "dst": "lead_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "cash_discount_amt",
+        "dst": "amount_comp",
+        "type_convert": "auto"
+      },
+      {
+        "src": "other_amt",
+        "dst": "type_contract",
+        "type_convert": "auto"
+      },
+      {
+        "src": "gross_amt",
+        "dst": "from_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "basic_amt",
+        "dst": "forecast_month",
+        "type_convert": "auto"
+      },
+      {
+        "src": "guide_rail_type",
+        "dst": "quot_final_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "overhead",
+        "dst": "created_by",
+        "type_convert": "auto"
+      },
+      {
+        "src": "overload_rope",
+        "dst": "lead_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "operation_type",
+        "dst": "quatation_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "landing_door2",
+        "dst": "lead_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "no_floor_landing1",
+        "dst": "is_final_ordinary",
+        "type_convert": "auto"
+      },
+      {
+        "src": "no_floor_landing2",
+        "dst": "is_final_ordinary",
+        "type_convert": "auto"
+      },
+      {
+        "src": "landing_door_subtype2",
+        "dst": "amount_ordinary",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_status",
+        "dst": "job_status",
+        "type_convert": "auto"
+      },
+      {
+        "src": "tax_amount",
+        "dst": "amount_comp",
+        "type_convert": "auto"
+      },
+      {
+        "src": "gst_per",
+        "dst": "gst_percentage",
+        "type_convert": "auto"
+      },
+      {
+        "src": "created_by",
+        "dst": "created_by",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_raw_material",
+    "target_table": "tbl_other_material",
+    "columns": [
+      {
+        "src": "Id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "name",
+        "dst": "other_material_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "prize",
+        "dst": "price",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_revised_amc_quatation",
+    "target_table": "tbl_revised_amc_quatation",
+    "columns": [
+      {
+        "src": "quatation_edition",
+        "dst": "quatation_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "amc_quatation_id",
+        "dst": "amc_quatation_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quatation_date",
+        "dst": "quatation_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "lead_id",
+        "dst": "lead_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "revised_quatation_id",
+        "dst": "revised_quatation_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "customer_id",
+        "dst": "customer_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "site_id",
+        "dst": "site_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "no_of_elevator",
+        "dst": "no_of_elevator",
+        "type_convert": "auto"
+      },
+      {
+        "src": "make_of_elevator",
+        "dst": "make_of_elevator",
+        "type_convert": "auto"
+      },
+      {
+        "src": "type_of_elevator",
+        "dst": "type_of_elevator",
+        "type_convert": "auto"
+      },
+      {
+        "src": "from_date",
+        "dst": "from_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "to_date",
+        "dst": "to_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "amount_ordinary",
+        "dst": "amount_ordinary",
+        "type_convert": "auto"
+      },
+      {
+        "src": "gst_ordinary",
+        "dst": "gst_ordinary",
+        "type_convert": "auto"
+      },
+      {
+        "src": "status",
+        "dst": "status",
+        "type_convert": "auto"
+      },
+      {
+        "src": "is_final_ordinary",
+        "dst": "is_final_ordinary",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quot_final_date",
+        "dst": "quot_final_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "amount_semicomp",
+        "dst": "amount_semicomp",
+        "type_convert": "auto"
+      },
+      {
+        "src": "gst_semi",
+        "dst": "gst_semi",
+        "type_convert": "auto"
+      },
+      {
+        "src": "is_final_semicomp",
+        "dst": "is_final_semicomp",
+        "type_convert": "auto"
+      },
+      {
+        "src": "amount_comp",
+        "dst": "amount_comp",
+        "type_convert": "auto"
+      },
+      {
+        "src": "gst_comp",
+        "dst": "gst_comp",
+        "type_convert": "auto"
+      },
+      {
+        "src": "is_final_comp",
+        "dst": "is_final_comp",
+        "type_convert": "auto"
+      },
+      {
+        "src": "type_contract",
+        "dst": "type_contract",
+        "type_convert": "auto"
+      },
+      {
+        "src": "no_of_services",
+        "dst": "no_of_services",
+        "type_convert": "auto"
+      },
+      {
+        "src": "gst_percentage",
+        "dst": "gst_percentage",
+        "type_convert": "auto"
+      },
+      {
+        "src": "is_final",
+        "dst": "is_final",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_status",
+        "dst": "job_status",
+        "type_convert": "auto"
+      },
+      {
+        "src": "payment_term",
+        "dst": "payment_term",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_revised_quatation",
+    "target_table": "tbl_revised_amc_quatation",
+    "columns": [
+      {
+        "src": "quatation_date",
+        "dst": "quatation_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quatation_id",
+        "dst": "amc_quatation_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "main_price",
+        "dst": "is_revised",
+        "type_convert": "auto"
+      },
+      {
+        "src": "revised_quatation_id",
+        "dst": "revised_quatation_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quatation_edition",
+        "dst": "quatation_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "lead_id",
+        "dst": "lead_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "final_amount",
+        "dst": "quot_final_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "gross_amt",
+        "dst": "from_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "basic_amt",
+        "dst": "forecast_month",
+        "type_convert": "auto"
+      },
+      {
+        "src": "installation_amt",
+        "dst": "quatation_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "transport_amt",
+        "dst": "forecast_month",
+        "type_convert": "auto"
+      },
+      {
+        "src": "load_amt",
+        "dst": "lead_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "load_per_amt",
+        "dst": "lead_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "cash_discount_amt",
+        "dst": "amount_comp",
+        "type_convert": "auto"
+      },
+      {
+        "src": "other_amt",
+        "dst": "type_contract",
+        "type_convert": "auto"
+      },
+      {
+        "src": "is_final",
+        "dst": "is_final",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_status",
+        "dst": "job_status",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_revised_quotation_material",
+    "target_table": "tbl_selected_quotation_material",
+    "columns": [
+      {
+        "src": "id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "revised_quatation_id",
+        "dst": "quotation_lift_detail_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quotation_material_name",
+        "dst": "material_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quantity",
+        "dst": "quantity",
+        "type_convert": "auto"
+      },
+      {
+        "src": "lead_id",
+        "dst": "lead_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quatation_id",
+        "dst": "quotation_lift_detail_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "material_id",
+        "dst": "material_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quatation_date",
+        "dst": "quotation_lift_detail_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "prize",
+        "dst": "price",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_revised_renewal_amc_quatation",
+    "target_table": "tbl_revised_renewal_amc_quatation",
+    "columns": [
+      {
+        "src": "revised_renewl_id",
+        "dst": "revised_renewl_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quatation_edition",
+        "dst": "quatation_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "amc_renewl_quatation_id",
+        "dst": "amc_renewl_quatation_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "pre_job_id",
+        "dst": "pre_job_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quatation_dt",
+        "dst": "quatation_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "customer_id",
+        "dst": "customer_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "site_id",
+        "dst": "site_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "no_of_elevator",
+        "dst": "no_of_elevator",
+        "type_convert": "auto"
+      },
+      {
+        "src": "make_of_elevator",
+        "dst": "make_of_elevator",
+        "type_convert": "auto"
+      },
+      {
+        "src": "type_of_elevator",
+        "dst": "type_of_elevator",
+        "type_convert": "auto"
+      },
+      {
+        "src": "form_date",
+        "dst": "from_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "to_date",
+        "dst": "to_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "amount_ordinary",
+        "dst": "amount_ordinary",
+        "type_convert": "auto"
+      },
+      {
+        "src": "gst_ordinary",
+        "dst": "gst_ordinary",
+        "type_convert": "auto"
+      },
+      {
+        "src": "is_final_ordinary",
+        "dst": "is_final_ordinary",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quot_final_date",
+        "dst": "quot_final_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "amount_semicomp",
+        "dst": "amount_semicomp",
+        "type_convert": "auto"
+      },
+      {
+        "src": "gst_semi",
+        "dst": "gst_semi",
+        "type_convert": "auto"
+      },
+      {
+        "src": "is_final_semicomp",
+        "dst": "is_final_semicomp",
+        "type_convert": "auto"
+      },
+      {
+        "src": "amount_comp",
+        "dst": "amount_comp",
+        "type_convert": "auto"
+      },
+      {
+        "src": "gst_comp",
+        "dst": "gst_comp",
+        "type_convert": "auto"
+      },
+      {
+        "src": "is_final_comp",
+        "dst": "is_final_comp",
+        "type_convert": "auto"
+      },
+      {
+        "src": "type_contract",
+        "dst": "type_contract",
+        "type_convert": "auto"
+      },
+      {
+        "src": "no_of_services",
+        "dst": "no_of_services",
+        "type_convert": "auto"
+      },
+      {
+        "src": "gst_percentage",
+        "dst": "gst_percentage",
+        "type_convert": "auto"
+      },
+      {
+        "src": "is_final",
+        "dst": "is_final",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_status",
+        "dst": "job_status",
+        "type_convert": "auto"
+      },
+      {
+        "src": "status",
+        "dst": "status",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_rights_master",
+    "target_table": "tbl_other_material",
+    "columns": [
+      {
+        "src": "id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "name_of_url",
+        "dst": "machine_room_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "sub_id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "sub_sub_id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "is_uppermost",
+        "dst": "operator_type",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_role",
+    "target_table": "tbl_role",
+    "columns": [
+      {
+        "src": "role_id",
+        "dst": "role_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "role",
+        "dst": "role",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_same_quatation_forsamelead",
+    "target_table": "tbl_amc_quatation",
+    "columns": [
+      {
+        "src": "same_quatation_forsamelead_id",
+        "dst": "amc_quatation_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quatation_id",
+        "dst": "amc_quatation_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quatation_no",
+        "dst": "quatation_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quatation_date",
+        "dst": "quatation_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quatation_edition",
+        "dst": "quatation_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "lead_id",
+        "dst": "lead_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "customer_id",
+        "dst": "customer_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "site_id",
+        "dst": "site_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "lift_type",
+        "dst": "to_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "capacity",
+        "dst": "created_by",
+        "type_convert": "auto"
+      },
+      {
+        "src": "speed",
+        "dst": "is_revised",
+        "type_convert": "auto"
+      },
+      {
+        "src": "car_travel",
+        "dst": "payment_term",
+        "type_convert": "auto"
+      },
+      {
+        "src": "no_of_stops",
+        "dst": "no_of_elevator",
+        "type_convert": "auto"
+      },
+      {
+        "src": "no_of_openings",
+        "dst": "no_of_services",
+        "type_convert": "auto"
+      },
+      {
+        "src": "no_of_floors",
+        "dst": "no_of_elevator",
+        "type_convert": "auto"
+      },
+      {
+        "src": "floors_designations",
+        "dst": "is_final_ordinary",
+        "type_convert": "auto"
+      },
+      {
+        "src": "cabin_type",
+        "dst": "quatation_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "cabin_flooring",
+        "dst": "is_final_ordinary",
+        "type_convert": "auto"
+      },
+      {
+        "src": "cabin_ceiling",
+        "dst": "combined_enquiry",
+        "type_convert": "auto"
+      },
+      {
+        "src": "cabin_air_system",
+        "dst": "combined_enquiry",
+        "type_convert": "auto"
+      },
+      {
+        "src": "cabin_color",
+        "dst": "amount_comp",
+        "type_convert": "auto"
+      },
+      {
+        "src": "light_fitting",
+        "dst": "is_final",
+        "type_convert": "auto"
+      },
+      {
+        "src": "car_enterance",
+        "dst": "payment_term",
+        "type_convert": "auto"
+      },
+      {
+        "src": "landing_enterance",
+        "dst": "payment_term",
+        "type_convert": "auto"
+      },
+      {
+        "src": "car_flatform",
+        "dst": "make_of_elevator",
+        "type_convert": "auto"
+      },
+      {
+        "src": "shafts_width",
+        "dst": "site_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "shafts_depth",
+        "dst": "status",
+        "type_convert": "auto"
+      },
+      {
+        "src": "req_machine_room",
+        "dst": "is_final_comp",
+        "type_convert": "auto"
+      },
+      {
+        "src": "machine_make",
+        "dst": "combined_enquiry",
+        "type_convert": "auto"
+      },
+      {
+        "src": "machine_capacity",
+        "dst": "combined_enquiry",
+        "type_convert": "auto"
+      },
+      {
+        "src": "req_drive",
+        "dst": "from_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "req_drive_capacity",
+        "dst": "type_contract",
+        "type_convert": "auto"
+      },
+      {
+        "src": "main_supply_system",
+        "dst": "payment_term",
+        "type_convert": "auto"
+      },
+      {
+        "src": "auxl_supply_system",
+        "dst": "amount_semicomp",
+        "type_convert": "auto"
+      },
+      {
+        "src": "control_panel",
+        "dst": "type_contract",
+        "type_convert": "auto"
+      },
+      {
+        "src": "control_panel_type",
+        "dst": "type_contract",
+        "type_convert": "auto"
+      },
+      {
+        "src": "signals",
+        "dst": "is_final",
+        "type_convert": "auto"
+      },
+      {
+        "src": "dbg_calculation",
+        "dst": "amc_quatation_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "car_internal_width",
+        "dst": "quot_final_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "car_internal_depth",
+        "dst": "quot_final_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "car_internal_height",
+        "dst": "is_final_semicomp",
+        "type_convert": "auto"
+      },
+      {
+        "src": "standerd_feaures",
+        "dst": "gst_percentage",
+        "type_convert": "auto"
+      },
+      {
+        "src": "rate",
+        "dst": "from_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "lift_qnty",
+        "dst": "forecast_month",
+        "type_convert": "auto"
+      },
+      {
+        "src": "ard_device",
+        "dst": "is_revised",
+        "type_convert": "auto"
+      },
+      {
+        "src": "pwd_amt",
+        "dst": "to_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "power_backup",
+        "dst": "type_contract",
+        "type_convert": "auto"
+      },
+      {
+        "src": "overload_device",
+        "dst": "no_of_services",
+        "type_convert": "auto"
+      },
+      {
+        "src": "fabricated_structure",
+        "dst": "forecast_month",
+        "type_convert": "auto"
+      },
+      {
+        "src": "pit_depth",
+        "dst": "to_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "bamboo_scaf_amt",
+        "dst": "amount_semicomp",
+        "type_convert": "auto"
+      },
+      {
+        "src": "electrical_work_amt",
+        "dst": "quot_final_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "final_amount",
+        "dst": "quot_final_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "discount",
+        "dst": "amount_comp",
+        "type_convert": "auto"
+      },
+      {
+        "src": "status",
+        "dst": "status",
+        "type_convert": "auto"
+      },
+      {
+        "src": "gst_show",
+        "dst": "gst_no",
+        "type_convert": "auto"
+      },
+      {
+        "src": "is_final",
+        "dst": "is_final",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quot_final_date",
+        "dst": "quot_final_date",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_selected_quotation_material",
+    "target_table": "tbl_selected_quotation_material",
+    "columns": [
+      {
+        "src": "id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quotation_material_name",
+        "dst": "material_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quantity",
+        "dst": "quantity",
+        "type_convert": "auto"
+      },
+      {
+        "src": "prize",
+        "dst": "price",
+        "type_convert": "auto"
+      },
+      {
+        "src": "lead_id",
+        "dst": "lead_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quatation_id",
+        "dst": "quotation_lift_detail_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "material_id",
+        "dst": "material_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "operator_type",
+        "dst": "operator_type",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_site",
+    "target_table": "tbl_site",
+    "columns": [
+      {
+        "src": "site_id",
+        "dst": "site_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "customer_id",
+        "dst": "customer_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "site_name",
+        "dst": "site_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "site_address",
+        "dst": "site_address",
+        "type_convert": "auto"
+      },
+      {
+        "src": "status",
+        "dst": "status",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_site_expenses",
+    "target_table": "tbl_site_expense",
+    "columns": [
+      {
+        "src": "site_expense_id",
+        "dst": "expense_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "date",
+        "dst": "expense_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "site_id",
+        "dst": "expense_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "expense_amt",
+        "dst": "expense_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "payment_mod",
+        "dst": "payment_method",
+        "type_convert": "auto"
+      },
+      {
+        "src": "expense_habdover_id",
+        "dst": "expense_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "narration",
+        "dst": "narration",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_ss_telescopic",
+    "target_table": "tbl_css_style",
+    "columns": [
+      {
+        "src": "Id",
+        "dst": "id",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_status",
+    "target_table": "job_status",
+    "columns": [
+      {
+        "src": "status_id",
+        "dst": "status",
+        "type_convert": "auto"
+      },
+      {
+        "src": "job_id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "status",
+        "dst": "status",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_stock",
+    "target_table": "tbl_site",
+    "columns": [
+      {
+        "src": "stock_id",
+        "dst": "site_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "generated_key",
+        "dst": "site_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "vendor_id",
+        "dst": "site_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "material_name",
+        "dst": "site_name",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_tax_add_to_quat",
+    "target_table": "tbl_mod_quot",
+    "columns": [
+      {
+        "src": "quat_tax_id",
+        "dst": "mod_quot_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "quatation_id",
+        "dst": "quatation_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "tax_id",
+        "dst": "job_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "tax_amount",
+        "dst": "gst_amt",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_tax_detail",
+    "target_table": "tbl_mod_quot_detail",
+    "columns": [
+      {
+        "src": "tax_id",
+        "dst": "mod_quot_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "tax_name",
+        "dst": "material_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "tax_percentage",
+        "dst": "guarantee",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_tax_to_revised_quat",
+    "target_table": "tbl_revised_amc_quatation",
+    "columns": [
+      {
+        "src": "revised_quat_tax_id",
+        "dst": "revised_quatation_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "revised_quatation_id",
+        "dst": "revised_quatation_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "tax_id",
+        "dst": "lead_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "tax_amount",
+        "dst": "amount_comp",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_todo",
+    "target_table": "tbl_todo",
+    "columns": [
+      {
+        "src": "todo_id",
+        "dst": "todo_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "lead_id",
+        "dst": "lead_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "user",
+        "dst": "purpose",
+        "type_convert": "auto"
+      },
+      {
+        "src": "purpose",
+        "dst": "purpose",
+        "type_convert": "auto"
+      },
+      {
+        "src": "todo_date",
+        "dst": "todo_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "time",
+        "dst": "time",
+        "type_convert": "auto"
+      },
+      {
+        "src": "venue",
+        "dst": "venue",
+        "type_convert": "auto"
+      },
+      {
+        "src": "activity_id",
+        "dst": "activity_by",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_type_of_lift",
+    "target_table": "tbl_type_of_lift",
+    "columns": [
+      {
+        "src": "lift_type_id",
+        "dst": "lift_type_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "type_of_lift",
+        "dst": "lift_type_id",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_user_attendance",
+    "target_table": "tbl_other_material",
+    "columns": [
+      {
+        "src": "attendance_id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "employee_id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "in_time",
+        "dst": "quantity",
+        "type_convert": "auto"
+      },
+      {
+        "src": "out_time",
+        "dst": "other_material_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "date_created",
+        "dst": "person_capacity_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "assign_work",
+        "dst": "machine_room_id",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_user_leave",
+    "target_table": "tbl_employee_leave",
+    "columns": [
+      {
+        "src": "leave_id",
+        "dst": "leave_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "employee_id",
+        "dst": "employee_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "role_id",
+        "dst": "leave_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "leave_type",
+        "dst": "leave_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "half_day_type",
+        "dst": "leave_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "leave_date",
+        "dst": "leave_to_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "from_date",
+        "dst": "leave_from_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "to_date",
+        "dst": "leave_to_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "total_leave_days",
+        "dst": "leave_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "leave_reason",
+        "dst": "leave_reason",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_user_role",
+    "target_table": "tbl_role",
+    "columns": [
+      {
+        "src": "role_id",
+        "dst": "role_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "role",
+        "dst": "role",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_vendor_detail",
+    "target_table": "tbl_mod_quot_detail",
+    "columns": [
+      {
+        "src": "vendor_id",
+        "dst": "mod_quot_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "vendor_firm_name",
+        "dst": "material_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "contact_name",
+        "dst": "material_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "contact_number",
+        "dst": "material_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "email_id",
+        "dst": "mod_quot_detail_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "address",
+        "dst": "guarantee",
+        "type_convert": "auto"
+      },
+      {
+        "src": "status",
+        "dst": "rate",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_vendor_mail",
+    "target_table": "tbl_other_material",
+    "columns": [
+      {
+        "src": "vendor_mail_id",
+        "dst": "other_material_main_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "vendor_id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "mail_date",
+        "dst": "capacity_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "mail_subject",
+        "dst": "quantity_unit",
+        "type_convert": "auto"
+      },
+      {
+        "src": "mail_body",
+        "dst": "machine_room_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "file_path",
+        "dst": "person_capacity_id",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_vendor_payment",
+    "target_table": "tbl_ni_job_payment",
+    "columns": [
+      {
+        "src": "vendor_payment_id",
+        "dst": "payment_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "vendor_id",
+        "dst": "job_id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "payment_date",
+        "dst": "payment_date",
+        "type_convert": "auto"
+      },
+      {
+        "src": "payment_type",
+        "dst": "payment_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "cheque_no",
+        "dst": "cheque_no",
+        "type_convert": "auto"
+      },
+      {
+        "src": "bank_name",
+        "dst": "bank_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "branch_name",
+        "dst": "branch_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "amount_paid",
+        "dst": "amount_paid",
+        "type_convert": "auto"
+      },
+      {
+        "src": "payment_cleared",
+        "dst": "payment_cleared",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_wire_rope",
+    "target_table": "tbl_wire_rope",
+    "columns": [
+      {
+        "src": "id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "floors",
+        "dst": "floor",
+        "type_convert": "auto"
+      },
+      {
+        "src": "wire_rop_name",
+        "dst": "wire_rope_name",
+        "type_convert": "auto"
+      },
+      {
+        "src": "wire_rop_type",
+        "dst": "wire_rope_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "operator_type",
+        "dst": "wire_rope_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "wire_rope_qty",
+        "dst": "wire_rope_qty",
+        "type_convert": "auto"
+      },
+      {
+        "src": "prize",
+        "dst": "price",
+        "type_convert": "auto"
+      }
+    ]
+  },
+  {
+    "source_table": "tbl_wire_rope_main",
+    "target_table": "tbl_wire_rope",
+    "columns": [
+      {
+        "src": "id",
+        "dst": "id",
+        "type_convert": "auto"
+      },
+      {
+        "src": "wire_rope_type",
+        "dst": "wire_rope_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "lift_type",
+        "dst": "machine_type",
+        "type_convert": "auto"
+      },
+      {
+        "src": "prize",
+        "dst": "price",
+        "type_convert": "auto"
+      }
+    ]
+  }
+]
